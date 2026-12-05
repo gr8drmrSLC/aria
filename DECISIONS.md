@@ -377,3 +377,16 @@ A research pass (read-only agent) on how reliable the tags are found:
 
 **Rejected.** A recurring tag-trend post (repetition, weak claim); explaining the AI/ML and robotics/ML overlap
 declines by policy or author behavior (no evidence).
+
+
+---
+
+## ADR-021: Backup job moves to the instance role; two findings recorded (2026-12-05)
+
+**Context.** The shared EC2 box has used a long-lived IAM user key (`aria-backup`) for the weekly S3 backup. The investor repo is retiring that key (see its DECISIONS.md, 2026-12-05). ARIA's weekly `scripts/backup_db.sh` was run on the box with only the instance role and its upload to `db/aria_2026-12-05.db` worked.
+
+**Finding 1: the prune step has been failing.** The script lists `db/` to delete backups over 90 days old. The listing now includes the `investor/` and `prediction-markets/` folders, whose empty names make `grep -oP` return 1, and `set -e` ends the script with exit 1 right after "Backup complete". The Nov 22 and Nov 29 runs show no prune lines, and the April backups are still in S3. No data is lost; nothing alerts on the failure. Not yet fixed. The script is also untracked in git (it exists only on the box and locally).
+
+**Finding 2: the old key is also in the local `.env`.** `.env` (git-ignored) holds the same `AWS_ACCESS_KEY_ID`/`AWS_SECRET_ACCESS_KEY` as the box's `aria-backup` key. No ARIA code reads them. `SECURITY.md` still lists the key as a normal setting.
+
+**Planned, each needing the founder's go.** Remove the three AWS lines from `.env`, update `SECURITY.md`, fix the prune step (skip names with no date) and commit `scripts/backup_db.sh`, and do these after the key is retired in IAM.
