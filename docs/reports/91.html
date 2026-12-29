@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARIA Intelligence Brief — 2026-12-29 — ARIA</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #1a1a1a; --ink-light: #4a4a4a; --rule: #2a2a2a;
+      --rule-light: #d0cfc8; --bg: #f5f3ee; --bg-card: #faf9f6;
+      --accent: #8b0000;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: 'Helvetica Neue', Arial, sans-serif;
+      --mono: 'Courier New', Courier, monospace;
+    }
+    body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .masthead {
+      border-bottom: 3px double var(--rule); padding: 1rem 2rem;
+      background: var(--bg-card); display: flex; align-items: center; gap: 1.5rem;
+    }
+    .masthead-title { font-size: 1.8rem; font-weight: 900; letter-spacing: -0.02em; }
+    .masthead-title span { font-size: 0.75rem; font-weight: 400; color: var(--ink-light);
+      letter-spacing: 0.1em; text-transform: uppercase; display: block; }
+
+    .page { max-width: 860px; margin: 0 auto; padding: 2rem; }
+
+    .report-meta {
+      font-family: var(--sans); font-size: 0.72rem; color: var(--ink-light);
+      border-bottom: 1px solid var(--rule-light); padding-bottom: 0.75rem; margin-bottom: 1.5rem;
+      display: flex; gap: 2rem; flex-wrap: wrap;
+    }
+
+    .trigger-tag {
+      background: var(--accent); color: #fff; font-family: var(--sans);
+      font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 0.15rem 0.5rem; border-radius: 2px;
+    }
+
+    /* Markdown-rendered content styles */
+    .report-body h1 { font-size: 1.6rem; margin: 1.5rem 0 0.5rem; border-bottom: 1px solid var(--rule-light); padding-bottom: 0.3rem; }
+    .report-body h2 { font-size: 1.25rem; margin: 1.3rem 0 0.4rem; }
+    .report-body h3 { font-size: 1rem; margin: 1rem 0 0.3rem; }
+    .report-body p { margin: 0.6rem 0; }
+    .report-body ul, .report-body ol { margin: 0.5rem 0 0.5rem 1.5rem; }
+    .report-body li { margin: 0.25rem 0; }
+    .report-body table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.85rem; }
+    .report-body th { background: var(--rule); color: #fff; padding: 0.4rem 0.75rem; text-align: left; }
+    .report-body td { border: 1px solid var(--rule-light); padding: 0.35rem 0.75rem; }
+    .report-body tr:nth-child(even) td { background: var(--bg); }
+    .report-body code { font-family: var(--mono); font-size: 0.85em; background: var(--bg);
+      border: 1px solid var(--rule-light); padding: 0.1rem 0.3rem; border-radius: 2px; }
+    .report-body blockquote { border-left: 3px solid var(--accent); padding-left: 1rem;
+      color: var(--ink-light); font-style: italic; margin: 0.75rem 0; }
+    .report-body strong { font-weight: 700; }
+    .report-body em { font-style: italic; }
+    .report-body hr { border: none; border-top: 1px solid var(--rule-light); margin: 1.5rem 0; }
+
+    footer {
+      border-top: 2px solid var(--rule); margin-top: 3rem; padding: 1rem 2rem;
+      font-family: var(--sans); font-size: 0.68rem; color: var(--ink-light);
+      text-align: center; background: var(--bg-card);
+    }
+  </style>
+</head>
+<body>
+
+<header class="masthead">
+  <div>
+    <a href="../index.html" style="color:var(--ink);">
+      <p class="masthead-title">ARIA<span>Autonomous Research Intelligence Agent</span></p>
+    </a>
+  </div>
+</header>
+
+<main class="page">
+  <div class="report-meta">
+    <span>Published: 2026-12-29</span>
+    <span>57 papers analyzed</span>
+    
+      <span class="trigger-tag">Cross-domain cluster: 4 papers bridge mu…</span>
+    
+      <span class="trigger-tag">Novelty burst: 36/57 papers (63%) scored…</span>
+    
+  </div>
+
+  <div class="report-body">
+    <h1>ARIA Intelligence Brief</h1>
+<p><strong>Date:</strong> 2026-12-29 | <strong>Corpus:</strong> 57 papers | <strong>Avg. Novelty:</strong> 7.1/10</p>
+<hr />
+<h2>Executive Summary</h2>
+<p>Today's corpus is anomalously signal-dense: 63% of papers scored high-novelty, driven by a convergence of foundational theoretical results and practical systems advances across ML, robotics, and scientific AI. The most consequential finding is a formal proof—verified in Lean—that accurate graph networks <em>contain</em> exact dynamic programs, closing a decade-long gap in neural algorithmic reasoning. Concurrently, multiple domains (inference systems, robotics, scientific discovery) are seeing architectural paradigm shifts that trade ad-hoc scaffolding for principled, end-to-end designs.</p>
+<hr />
+<h2>Key Findings</h2>
+<ul>
+<li>
+<p><strong>Neural networks as algorithm containers, not just imitators.</strong> <a href="https://arxiv.org/abs/2612.44607v1">Approximate Graph Networks Contain Exact Dynamic Programs</a> proves—with Lean verification—that sufficiently accurate GNNs with non-negative weights and min-aggregation must encode exact dynamic programs in their weights. This shifts the theoretical foundation of neural algorithmic reasoning from empirical generalization claims to extractable, certifiable algorithms.</p>
+</li>
+<li>
+<p><strong>End-to-end retrieval is ready to replace post-hoc RAG.</strong> <a href="https://arxiv.org/abs/2612.44477v1">Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention</a> embeds sparse attention–based retrieval directly into the LM forward pass, cutting time-to-first-token by 3× and improving accuracy at 32M-token scale. This renders the standard pipeline RAG architecture obsolete for latency-sensitive applications.</p>
+</li>
+<li>
+<p><strong>Classifier-free guidance is architecturally redundant.</strong> <a href="https://arxiv.org/abs/2612.44509v1">Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer</a> demonstrates that a single frozen linear layer can replace the entire dual-pass CFG mechanism in Diffusion Transformers, halving inference compute while improving FID. The result challenges the assumption that conditional generation requires separate unconditional passes.</p>
+</li>
+<li>
+<p><strong>Speculative decoding gains a correctness fix for high-temperature regimes.</strong> <a href="https://arxiv.org/abs/2612.44440v1">Gumbo: Gumbel Optimized High-Temperature Speculative Sampling</a> resolves a previously unaddressed distributional error in greedy-drafted speculative decoding at high temperatures via multi-draft Gumbel coupling, delivering up to 20.5% speedup with O(|V|) overhead—important for production LLM serving at non-greedy settings.</p>
+</li>
+<li>
+<p><strong>World models fail silently on causal questions.</strong> <a href="https://arxiv.org/abs/2612.44547v1">When Do World Models Get "What If" Right?</a> introduces checkpoint-forked Rung-2 CATE auditing to expose systematic failures in interventional reasoning that standard trajectory-accuracy benchmarks cannot detect. This is a critical diagnostic gap for anyone deploying world models in planning or decision-support loops.</p>
+</li>
+</ul>
+<hr />
+<h2>Emerging Themes</h2>
+<p>Three cross-cutting patterns dominate today's corpus. First, <strong>the elimination of inference-time redundancy</strong>: CFG removal in diffusion models, Retrieval Layers replacing pipeline RAG, and Gumbo fixing speculative decoding all reflect a maturing push to collapse multi-stage or dual-pass inference into single, principled forward passes—with better performance, not just better efficiency. Second, <strong>formalization and rigor as a first-class deliverable</strong>: the GNN dynamic programming proof (Lean-verified), tight minimax bounds for <a href="https://arxiv.org/abs/2612.44592v1">The Price of Joint Differential Privacy in Bandits</a>, and minimax optimality characterization in <a href="https://arxiv.org/abs/2612.44646v1">Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent</a> signal that theoretical ML is entering a phase where machine-checkable proofs are expected, not optional. Third, <strong>science-domain AI is maturing beyond benchmarks</strong>: <a href="https://arxiv.org/abs/2612.44685v1">ShiftMind</a> surpasses specialist NMR tools with top-1 predictions, and <a href="https://arxiv.org/abs/2612.44525v1">FAME</a> enables cross-modal inference of unobservable stellar properties—both representing genuine capability advances over domain specialists rather than incremental benchmark improvements. The robotics cluster (<a href="https://arxiv.org/abs/2612.44639v1">WaterCraft</a>, <a href="https://arxiv.org/abs/2612.44465v1">CAPO</a>, <a href="https://arxiv.org/abs/2612.44575v1">PETTS-55K</a>) collectively signals zero-shot physical transfer becoming a standard expectation rather than a stretch goal.</p>
+<hr />
+<h2>Notable Papers</h2>
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Score</th>
+<th>Categories</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.44607v1">Approximate Graph Networks Contain Exact Dynamic Programs</a></td>
+<td>8.8</td>
+<td>cs.LG</td>
+<td><a href="https://arxiv.org/abs/2612.44607v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.44639v1">WaterCraft: Proprioceptive Fluid-Field Inference Enables Autonomous Marine Navigation</a></td>
+<td>8.5</td>
+<td>cs.RO</td>
+<td><a href="https://arxiv.org/abs/2612.44639v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.44685v1">ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation</a></td>
+<td>8.4</td>
+<td>cs.LG</td>
+<td><a href="https://arxiv.org/abs/2612.44685v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.44477v1">Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention</a></td>
+<td>8.3</td>
+<td>cs.CL, cs.IR, cs.LG</td>
+<td><a href="https://arxiv.org/abs/2612.44477v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.44592v1">The Price of Joint Differential Privacy in Bandits</a></td>
+<td>8.3</td>
+<td>cs.LG, cs.CR, stat.ML</td>
+<td><a href="https://arxiv.org/abs/2612.44592v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.44547v1">When Do World Models Get "What If" Right?</a></td>
+<td>8.2</td>
+<td>cs.LG, cs.AI</td>
+<td><a href="https://arxiv.org/abs/2612.44547v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.44509v1">Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer</a></td>
+<td>8.1</td>
+<td>cs.CV, cs.LG</td>
+<td><a href="https://arxiv.org/abs/2612.44509v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.44525v1">FAME: Factorized Astronomical Multimodal Embeddings</a></td>
+<td>8.0</td>
+<td>cs.LG, astro-ph.IM</td>
+<td><a href="https://arxiv.org/abs/2612.44525v1">arXiv</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Analyst Note</h2>
+<p>The 63% high-novelty rate in this corpus is a statistical outlier and warrants sustained attention: this is not a routine sampling fluctuation but reflects genuine simultaneous advances across theory, systems, and applications. The most strategically significant result is the GNN dynamic programming theorem—if the extraction methodology scales, it offers a path to <em>auditing</em> neural networks for algorithmic correctness, with implications for safety-critical deployment. Watch for follow-on work extending the Lean verification to other aggregation schemes and relaxing the non-negativity constraint. On the systems side, the convergence of Retrieval Layers, CFG elimination, and Gumbo suggests that 2027 will see substantial inference cost reduction across modalities without accuracy sacrifice—teams still running dual-pass diffusion pipelines or pipeline RAG at scale should treat these as near-term migration targets. The CATE auditing framework for world models is the quiet sleeper here: as world</p>
+  </div>
+
+  <p style="margin-top:2rem;">
+    <a href="../index.html">&larr; Back to ARIA dashboard</a>
+  </p>
+</main>
+
+<footer>
+  ARIA &mdash; Autonomous Research Intelligence Agent &mdash; Built with Claude API
+</footer>
+
+</body>
+</html>
