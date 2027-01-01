@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARIA Intelligence Brief — 2027-01-01 — ARIA</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #1a1a1a; --ink-light: #4a4a4a; --rule: #2a2a2a;
+      --rule-light: #d0cfc8; --bg: #f5f3ee; --bg-card: #faf9f6;
+      --accent: #8b0000;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: 'Helvetica Neue', Arial, sans-serif;
+      --mono: 'Courier New', Courier, monospace;
+    }
+    body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .masthead {
+      border-bottom: 3px double var(--rule); padding: 1rem 2rem;
+      background: var(--bg-card); display: flex; align-items: center; gap: 1.5rem;
+    }
+    .masthead-title { font-size: 1.8rem; font-weight: 900; letter-spacing: -0.02em; }
+    .masthead-title span { font-size: 0.75rem; font-weight: 400; color: var(--ink-light);
+      letter-spacing: 0.1em; text-transform: uppercase; display: block; }
+
+    .page { max-width: 860px; margin: 0 auto; padding: 2rem; }
+
+    .report-meta {
+      font-family: var(--sans); font-size: 0.72rem; color: var(--ink-light);
+      border-bottom: 1px solid var(--rule-light); padding-bottom: 0.75rem; margin-bottom: 1.5rem;
+      display: flex; gap: 2rem; flex-wrap: wrap;
+    }
+
+    .trigger-tag {
+      background: var(--accent); color: #fff; font-family: var(--sans);
+      font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 0.15rem 0.5rem; border-radius: 2px;
+    }
+
+    /* Markdown-rendered content styles */
+    .report-body h1 { font-size: 1.6rem; margin: 1.5rem 0 0.5rem; border-bottom: 1px solid var(--rule-light); padding-bottom: 0.3rem; }
+    .report-body h2 { font-size: 1.25rem; margin: 1.3rem 0 0.4rem; }
+    .report-body h3 { font-size: 1rem; margin: 1rem 0 0.3rem; }
+    .report-body p { margin: 0.6rem 0; }
+    .report-body ul, .report-body ol { margin: 0.5rem 0 0.5rem 1.5rem; }
+    .report-body li { margin: 0.25rem 0; }
+    .report-body table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.85rem; }
+    .report-body th { background: var(--rule); color: #fff; padding: 0.4rem 0.75rem; text-align: left; }
+    .report-body td { border: 1px solid var(--rule-light); padding: 0.35rem 0.75rem; }
+    .report-body tr:nth-child(even) td { background: var(--bg); }
+    .report-body code { font-family: var(--mono); font-size: 0.85em; background: var(--bg);
+      border: 1px solid var(--rule-light); padding: 0.1rem 0.3rem; border-radius: 2px; }
+    .report-body blockquote { border-left: 3px solid var(--accent); padding-left: 1rem;
+      color: var(--ink-light); font-style: italic; margin: 0.75rem 0; }
+    .report-body strong { font-weight: 700; }
+    .report-body em { font-style: italic; }
+    .report-body hr { border: none; border-top: 1px solid var(--rule-light); margin: 1.5rem 0; }
+
+    footer {
+      border-top: 2px solid var(--rule); margin-top: 3rem; padding: 1rem 2rem;
+      font-family: var(--sans); font-size: 0.68rem; color: var(--ink-light);
+      text-align: center; background: var(--bg-card);
+    }
+  </style>
+</head>
+<body>
+
+<header class="masthead">
+  <div>
+    <a href="../index.html" style="color:var(--ink);">
+      <p class="masthead-title">ARIA<span>Autonomous Research Intelligence Agent</span></p>
+    </a>
+  </div>
+</header>
+
+<main class="page">
+  <div class="report-meta">
+    <span>Published: 2027-01-01</span>
+    <span>200 papers analyzed</span>
+    
+      <span class="trigger-tag">Volume spike: 200 papers vs. 130 histori…</span>
+    
+      <span class="trigger-tag">Cross-domain cluster: 8 papers bridge mu…</span>
+    
+      <span class="trigger-tag">Novelty burst: 127/200 papers (64%) scor…</span>
+    
+  </div>
+
+  <div class="report-body">
+    <h1>ARIA Intelligence Brief — 2027-01-01</h1>
+<hr />
+<h2>Executive Summary</h2>
+<p>A significant volume and novelty spike — 200 papers at 64% high-novelty, against a historical mean of 130 — marks today's corpus as a genuine inflection point rather than routine activity. The dominant signal is the convergence of LLM-based agents as <em>scientific instruments</em>: coding agents evolving physics simulators, synthesizing neural circuits, discovering crystals, and generating catalysts, all producing verifiable, inspectable artifacts rather than black-box weights. Simultaneously, a cluster of foundational theory papers closes long-open problems in private learning and learning-theoretic tradeoffs, signaling that the theoretical scaffolding for the next generation of ML is being finalized.</p>
+<hr />
+<h2>Key Findings</h2>
+<ul>
+<li>
+<p><strong>Symbolic world models via evolutionary code generation.</strong> <a href="https://arxiv.org/abs/2612.51061v1">Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms</a> demonstrates that agent swarms iteratively rewriting physics simulator source code — minimizing next-frame prediction error on real robot video — produce symbolic world models that outperform large neural video models while remaining LLM-interpretable for model-based control. This is the clearest demonstration to date that symbolic and learned world models are not in competition; agents can <em>generate</em> the former from data.</p>
+</li>
+<li>
+<p><strong>VLM representational structure is more regular than assumed.</strong> <a href="https://arxiv.org/abs/2612.50862v1">Splice: Vision-Language Models Share Perception, Not Reasoning</a> establishes that independently trained VLMs from different families share perceptual representations up to a linear map, but <em>not</em> reasoning computations — meaning a small model can perceive on behalf of a frozen large model with near-full performance retention on video QA. The practical implication is modular, compute-efficient VLM pipelines; the theoretical implication is that perception and reasoning are architecturally separable in ways not previously confirmed empirically.</p>
+</li>
+<li>
+<p><strong>Quantum voltage sensing at the molecular scale.</strong> <a href="https://arxiv.org/abs/2612.50374v1">A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit</a> proposes using the Stark effect on fluorescent-protein spin qubits to report absolute membrane potential as a spin resonance frequency — eliminating the expression-level and bleaching confounds that plague all current optical voltage indicators. If experimentally realized, this breaks a decades-long measurement barrier in neuroscience and cell biology.</p>
+</li>
+<li>
+<p><strong>Two independent papers close the characterization of differentially private PAC learning.</strong> <a href="https://arxiv.org/abs/2612.50950v1">The Sample Complexity of Private PAC Learning</a> introduces <em>stable radius</em> as the exact combinatorial characterization of approximate DP-PAC sample complexity, while <a href="https://arxiv.org/abs/2612.50893v1">Neighborhood Growth and the Sample Complexity of Differentially Private Learning</a> independently derives a tight characterization via neighborhood expansion, recovering VC bounds as a special case. The simultaneous resolution of this open problem from multiple angles on the same date is unusual and warrants close comparison of the two frameworks.</p>
+</li>
+<li>
+<p><strong>Model-refined benchmarks carry a hidden family bias.</strong> <a href="https://arxiv.org/abs/2612.50800v1">Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family</a> provides quantified evidence across COCO variants that SAM-refined labels systematically advantage the SAM family even as they move closer to careful human annotation. This has immediate implications for any evaluation pipeline that uses a foundation model to clean or expand a benchmark — a now-common practice.</p>
+</li>
+</ul>
+<hr />
+<h2>Emerging Themes</h2>
+<p>Three cross-cutting patterns dominate today's corpus. <strong>First, LLM agents as scientific code-writers</strong> appear across robotics (<a href="https://arxiv.org/abs/2612.51061v1">Evolving Physics Simulators</a>, <a href="https://arxiv.org/abs/2612.50692v1">Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models</a>), neuroscience (<a href="https://arxiv.org/abs/2612.50985v1">Neural Space Programming</a>), materials science (<a href="https://arxiv.org/abs/2612.50434v1">The Materials Scientist Agent</a>), and catalysis (<a href="https://arxiv.org/abs/2612.50338v1">Direct generation of stable catalyst surfaces from target reaction energetics</a>): the common thread is agents producing <em>inspectable, verifiable artifacts</em> — simulator code, wiring diagrams, crystal structures — rather than learned weights, which creates new possibilities for causal analysis and formal verification. <strong>Second, mechanistic interpretability is maturing into an engineering discipline</strong>: <a href="https://arxiv.org/abs/2612.51037v1">Where Do World Action Models Read Language?</a> uses causal interventions across 26,747 inference calls, <a href="https://arxiv.org/abs/2612.50862v1">Splice</a> deploys linear probing as a precision instrument, and <a href="https://arxiv.org/abs/2612.51184v1">Silent Influence</a> exposes behavioral manipulation invisible to rationale inspection — collectively shifting MI from post-hoc curiosity to actionable safety tooling. <strong>Third, theoretical foundations are consolidating</strong>: tight characterizations of DP-PAC learning, noisy-label one-pass tradeoffs (<a href="https://arxiv.org/abs/2612.50783v1">Sample–Memory Tradeoffs for One-Pass Learning with Noisy Labels</a>), minimax regret geometry (<a href="https://arxiv.org/abs/2612.50388v1">On the Hidden Geometry and Minimax Regret in Stochastic Bandit Convex Optimization</a>), conservation laws in neural networks (<a href="https://arxiv.org/abs/2612.50600v1">Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks</a>), and transformer certification (<a href="https://arxiv.org/abs/2612.50919v1">Conic Programming for Transformer Certification</a>) all appear simultaneously, suggesting a coordinated maturation of the theoretical ML community around problems that have been open for 3–6 years.</p>
+<hr />
+<h2>Notable Papers</h2>
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Score</th>
+<th>Categories</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.51061v1">Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms</a></td>
+<td>9.1</td>
+<td>cs.AI</td>
+<td><a href="https://arxiv.org/abs/2612.51061v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.50862v1">Splice: Vision-Language Models Share Perception, Not Reasoning</a></td>
+<td>9.1</td>
+<td>cs.CV, cs.AI, cs.LG, cs.RO</td>
+<td><a href="https://arxiv.org/abs/2612.50862v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.50374v1">A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit</a></td>
+<td>9.1</td>
+<td>cond-mat, physics.bio-ph, quant-ph</td>
+<td><a href="https://arxiv.org/abs/2612.50374v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.50985v1">Neural Space Programming: Compiling Natural Language into Biological Neural System</a></td>
+<td>8.7</td>
+<td>cs.LG, cs.NE</td>
+<td><a href="https://arxiv.org/abs/2612.50985v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.50919v1">Conic Programming for Transformer Certification</a></td>
+<td>8.6</td>
+<td>math.OC, cs.CL, cs.LG</td>
+<td><a href="https://arxiv.org/abs/2612.50919v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.50338v1">Direct generation of stable catalyst surfaces from target reaction energetics</a></td>
+<td>8.6</td>
+<td>cond-mat.mtrl-sci, cs.LG</td>
+<td><a href="https://arxiv.org/abs/2612.50338v1">arXiv</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.50800v1">Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family</a></td>
+<td>8.4</td>
+<td>cs.CV, cs.AI</td>
+<td><a href="https://arxiv.org/abs/2612.50800v1">arXiv</a></td>
+</tr>
+<tr>
+<td>[FlemingBench: How Many Scientific</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+  </div>
+
+  <p style="margin-top:2rem;">
+    <a href="../index.html">&larr; Back to ARIA dashboard</a>
+  </p>
+</main>
+
+<footer>
+  ARIA &mdash; Autonomous Research Intelligence Agent &mdash; Built with Claude API
+</footer>
+
+</body>
+</html>
